@@ -37,7 +37,7 @@ find entities that are created from it and update them (or something like that)
 1. have a directory filled with ".db" files
 2. each db file can have any amount of entities, so split is purely organizational/logical
 3. content looks like this 
-``` csharp
+``` cfg
 < chicken "Chicken"
 	[Position]
 	[Creature]
