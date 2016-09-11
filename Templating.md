@@ -71,3 +71,17 @@ find entities that are created from it and update them (or something like that)
 		mass = 0.01
 >	
 ```
+4. its parsed into a template object
+``` c#
+public class EntityTemplate
+    {
+        public string databaseID;
+        public string parentID; 
+        public string Name;
+
+        public Dictionary<string, Dictionary<string, string>> components 
+            = new Dictionary<string, Dictionary<string, string>>();        
+
+    }
+```
+5. template is used by entity factory, or to apply changes t existing entity
