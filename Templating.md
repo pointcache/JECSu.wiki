@@ -30,3 +30,42 @@ Entity GetEntity(string databaseID)
 
 * Template database allows to refresh template - read file on runtime and update cached template,
 find entities that are created from it and update them (or something like that)
+
+
+#pipeline
+
+1. have a directory filled with ".db" files
+2. each db file can have any amount of entities, so split is purely organizational/logical
+3. content looks like this 
+``` csharp
+< chicken "Chicken"
+	[Position]
+	[Creature]
+		max_hp = 90000
+		attack_dmg = 1
+		attack = meelee
+		range = 1
+		speed = 1
+		run_speed = 3
+		
+	[Behavior]
+		ai = animal/chicken
+	[ColorComponent]
+		color = #ffffff
+	[Resources]
+		prefabID = animals/chicken
+		iconID = animals/chicken
+>		
+< chicken_brown "Brown Chicken" chicken
+	[ColorComponent]
+		color = #ffffff
+	[Resources]
+		prefabID = animals/chicken
+		iconID = animals/chicken_brown
+>
+< feather "Feather" 
+	[Position]
+	[Item]
+		mass = 0.01
+>	
+```
