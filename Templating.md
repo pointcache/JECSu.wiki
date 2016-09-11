@@ -40,7 +40,7 @@ find entities that are created from it and update them (or something like that)
 ``` ini
 
 //Only value types are allowed, simple string/int/floats
-< chicken "Chicken" // database id, actual Name
+chicken "Chicken" // database id, actual Name
 	[Position] // component without any specific data, will be added by constructor
 	[Creature] // component with data, will be stored into database template, if no data is specified default values will be used
 		max_hp = 90000
@@ -57,19 +57,19 @@ find entities that are created from it and update them (or something like that)
 	[Resources]
 		prefabID = animals/chicken //strings used without quotes
 		iconID = animals/chicken
-> //end of entity 	
-< chicken_brown "Brown Chicken" chicken //ID, Name and PARENT ID
+
+chicken_brown "Brown Chicken" chicken //ID, Name and PARENT ID
 	[ColorComponent]
 		color = #ffffff //custom deserializer picks up aliases and converts them
 	[Resources]
 		prefabID = animals/chicken
 		iconID = animals/chicken_brown
->
-< feather "Feather" 
+
+feather "Feather" 
 	[Position]
 	[Item]
 		mass = 0.01
->	
+
 ```
 4. its parsed into a template object
 ``` c#
