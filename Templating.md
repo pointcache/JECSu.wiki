@@ -3,6 +3,7 @@ Idea:
 
 Benefits:
 * database of entity templates, with definition inheritance
+* runtime read/write/update/delta changes etc
 * allows for dynamic replacement of an entity/component with updated one 
 * human readable format, with emphasis on editability outside of editor, modding
 
