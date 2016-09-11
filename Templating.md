@@ -10,7 +10,7 @@ Benefits:
 Proposal:
 
 1. first step would be to have a "database" like system, that scans some root directory for all files of template format, builds a database from them. 
-2. the database itself must be configurable outside of editor through yaml file.
+2. the database itself must be configurable outside of editor through xml file.
 
 1. Database reads files, creates registry
 2. Registry is hierarchically sorted in order of inheritance (objects without parents first, and so on)
