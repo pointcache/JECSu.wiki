@@ -38,9 +38,11 @@ find entities that are created from it and update them (or something like that)
 2. each db file can have any amount of entities, so split is purely organizational/logical
 3. content looks like this 
 ``` ini
-< chicken "Chicken"
-	[Position]
-	[Creature]
+
+//Only value types are allowed, simple string/int/floats
+< chicken "Chicken" // database id, actual Name
+	[Position] // component without any specific data, will be added by constructor
+	[Creature] // component with data, will be stored into database template, if no data is specified default values will be used
 		max_hp = 90000
 		attack_dmg = 1
 		attack = meelee
@@ -53,12 +55,12 @@ find entities that are created from it and update them (or something like that)
 	[ColorComponent]
 		color = #ffffff
 	[Resources]
-		prefabID = animals/chicken
+		prefabID = animals/chicken //strings used without quotes
 		iconID = animals/chicken
->		
-< chicken_brown "Brown Chicken" chicken
+> //end of entity 	
+< chicken_brown "Brown Chicken" chicken //ID, Name and PARENT ID
 	[ColorComponent]
-		color = #ffffff
+		color = #ffffff //custom deserializer picks up aliases and converts them
 	[Resources]
 		prefabID = animals/chicken
 		iconID = animals/chicken_brown
